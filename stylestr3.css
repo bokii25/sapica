@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+body{
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar{
+    width: 100%;
+    background-color: #f2f2f2;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+}
+
+.allw{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.head{
+    display: flex;
+    justify-content: center;
+
+}
+
+.middle{
+
+    margin-top: 50px;
+    display: flex;
+    justify-content: baseline;
+    flex-direction: column;
+
+}
+
+.tit{
+    font-size: 20px;
+    font-weight: 600;
+    font-style: italic;
+
+}
+
+.hard{
+    font-weight: 600;
+    font-style: italic;
+}
+
+.imgcon{
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+    gap: 10px;
+}
+
+.iznluka{
+    width: 150px;
+    border-radius: 25px;
+}
+
+.btnslika{
+    width: 100px;
+    height: 30px;
+    border: none;
+    background-color: #000000;
+    color: #ffff;
+    font-style: italic;    
+    border-radius: 25px;
+    cursor: pointer;
+}
